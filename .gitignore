@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+provider_config.json
+.bak
+*.bak
